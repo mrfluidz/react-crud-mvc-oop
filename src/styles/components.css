@@ -1,13 +1,35 @@
 .btn {
-  padding: 8px 12px;
+  padding: 10px 12px;
   border-radius: 5px;
   border: none;
   cursor: pointer;
+  max-height: 35px;
+  max-width: 250px;
 }
 
 .btn-primary {
   background-color: #007bff;
   color: white;
+ 
+}
+.btn-secondary {
+  background-color: #b8810b;
+  color: white;
+  
+  
+}
+.btn-error {
+  background-color: #d41919;
+  color: white;
+}
+
+.btn-cancel{
+  background-color: #a09e9e;
+  color: white;
+}
+
+.margin-right-10{
+  margin-right: 10px;
 }
 
 .card {
