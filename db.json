@@ -1,0 +1,25 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Fluidz",
+      "email": "fluidz@example.com"
+    },
+    {
+      "id": "2",
+      "name": "Bob",
+      "email": "bob@example.com"
+    },
+    {
+      "name": "Harvey",
+      "email": "harvey@example.com",
+      "id": "O_lX1DA7TnQ"
+    },
+    {
+      "name": "YesSir",
+      "email": "yesSir@email.com",
+      "id": "x1Zhc2vg6-E"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
