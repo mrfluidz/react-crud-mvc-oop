@@ -16,4 +16,4 @@ A **React + JSON Server CRUD application** demonstrating **MVC architecture**, r
 
 ---
 
-## **Project Structure**
+
