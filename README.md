@@ -1,4 +1,4 @@
-# React CRUD Enterprise
+# React CRUD
 
 A **React + JSON Server CRUD application** demonstrating **MVC architecture**, reusable validations, and table-based user management — designed with **enterprise-ready principles**.
 
